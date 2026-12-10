@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 053330603bcf91c4bbf2b35e0fc1c3b3
+  - enabled: 1
+    path: Assets/Scenes/LevelSelection.unity
+    guid: ed6de44fbc0785a469393209c1e67635
+  - enabled: 1
+    path: Assets/Scenes/CharacterSelection.unity
+    guid: ac119680973ade347b40a16e1e730c06
+  - enabled: 1
+    path: Assets/Scenes/StoryScene.unity
+    guid: c1274c496574e4049a003b498c55235b
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/WinStoryScene.unity
+    guid: b71b20935f3886c4792017a929ec11c9
+  - enabled: 1
+    path: Assets/Scenes/LoseStoryScene.unity
+    guid: ceafdd700b86f324c93ffbc20240710f
+  - enabled: 1
+    path: Assets/Scenes/WIn.unity
+    guid: 37a5d11f325749f47a1a959dffd1423a
+  - enabled: 1
+    path: Assets/Scenes/Lose.unity
+    guid: ee79a98f2c697be4aa61a3f3a9f544c3
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 17a90f1218dc64f4aa5b49bca2f05097
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
+  m_UseUCBPForAssetBundles: 0
